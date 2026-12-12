@@ -1,0 +1,1342 @@
+{
+  "current_line_highlight": "gutter",
+  "semantic_tokens": "combined",
+  "global_lsp_settings": {
+    "semantic_token_rules": [
+      {
+        "token_type": "function",
+        "token_modifiers": [
+          "associated",
+          "declaration",
+          "static"
+        ],
+        "style": [
+          "polinka.semantic.rust.function.associated.declaration.static"
+        ]
+      },
+      {
+        "token_type": "method",
+        "token_modifiers": [
+          "associated",
+          "declaration",
+          "trait"
+        ],
+        "style": [
+          "polinka.semantic.rust.method.associated.declaration.trait"
+        ]
+      },
+      {
+        "token_type": "function",
+        "token_modifiers": [
+          "associated",
+          "static"
+        ],
+        "style": [
+          "polinka.semantic.rust.function.associated.static"
+        ]
+      },
+      {
+        "token_type": "function",
+        "token_modifiers": [
+          "declaration",
+          "public"
+        ],
+        "style": [
+          "polinka.semantic.rust.function.declaration.public"
+        ]
+      },
+      {
+        "token_type": "function",
+        "token_modifiers": [
+          "declaration",
+          "unsafe"
+        ],
+        "style": [
+          "polinka.semantic.rust.function.declaration.unsafe"
+        ]
+      },
+      {
+        "token_type": "method",
+        "token_modifiers": [
+          "associated",
+          "declaration"
+        ],
+        "style": [
+          "polinka.semantic.rust.method.associated.declaration"
+        ]
+      },
+      {
+        "token_type": "method",
+        "token_modifiers": [
+          "library",
+          "trait"
+        ],
+        "style": [
+          "polinka.semantic.rust.method.library.trait"
+        ]
+      },
+      {
+        "token_type": "method",
+        "token_modifiers": [
+          "reference",
+          "trait"
+        ],
+        "style": [
+          "polinka.semantic.rust.method.reference.trait"
+        ]
+      },
+      {
+        "token_type": "parameter",
+        "token_modifiers": [
+          "mutable",
+          "reference"
+        ],
+        "style": [
+          "polinka.semantic.rust.parameter.mutable.reference"
+        ]
+      },
+      {
+        "token_type": "variable",
+        "token_modifiers": [
+          "mutable",
+          "reference"
+        ],
+        "style": [
+          "polinka.semantic.rust.variable.mutable.reference"
+        ]
+      },
+      {
+        "token_type": "decorator",
+        "token_modifiers": [
+          "attribute"
+        ],
+        "style": [
+          "polinka.semantic.rust.decorator.attribute"
+        ]
+      },
+      {
+        "token_type": "enum",
+        "token_modifiers": [
+          "library"
+        ],
+        "style": [
+          "polinka.semantic.rust.enum.library"
+        ]
+      },
+      {
+        "token_type": "enum",
+        "token_modifiers": [
+          "public"
+        ],
+        "style": [
+          "polinka.semantic.rust.enum.public"
+        ]
+      },
+      {
+        "token_type": "enumMember",
+        "token_modifiers": [
+          "library"
+        ],
+        "style": [
+          "polinka.semantic.rust.enumMember.library"
+        ]
+      },
+      {
+        "token_type": "enumMember",
+        "token_modifiers": [
+          "public"
+        ],
+        "style": [
+          "polinka.semantic.rust.enumMember.public"
+        ]
+      },
+      {
+        "token_type": "function",
+        "token_modifiers": [
+          "library"
+        ],
+        "style": [
+          "polinka.semantic.rust.function.library"
+        ]
+      },
+      {
+        "token_type": "function",
+        "token_modifiers": [
+          "public"
+        ],
+        "style": [
+          "polinka.semantic.rust.function.public"
+        ]
+      },
+      {
+        "token_type": "function",
+        "token_modifiers": [
+          "unsafe"
+        ],
+        "style": [
+          "polinka.semantic.rust.function.unsafe"
+        ]
+      },
+      {
+        "token_type": "function",
+        "token_modifiers": [
+          "unsafe"
+        ],
+        "style": [
+          "polinka.semantic.rust.overlay.function.unsafe"
+        ]
+      },
+      {
+        "token_type": "generic",
+        "token_modifiers": [
+          "attribute"
+        ],
+        "style": [
+          "polinka.semantic.rust.generic.attribute"
+        ]
+      },
+      {
+        "token_type": "interface",
+        "token_modifiers": [
+          "library"
+        ],
+        "style": [
+          "polinka.semantic.rust.interface.library"
+        ]
+      },
+      {
+        "token_type": "interface",
+        "token_modifiers": [
+          "public"
+        ],
+        "style": [
+          "polinka.semantic.rust.interface.public"
+        ]
+      },
+      {
+        "token_type": "keyword",
+        "token_modifiers": [
+          "attribute"
+        ],
+        "style": [
+          "polinka.semantic.rust.keyword.attribute"
+        ]
+      },
+      {
+        "token_type": "keyword",
+        "token_modifiers": [
+          "unsafe"
+        ],
+        "style": [
+          "polinka.semantic.rust.keyword.unsafe"
+        ]
+      },
+      {
+        "token_type": "macro",
+        "token_modifiers": [
+          "library"
+        ],
+        "style": [
+          "polinka.semantic.rust.macro.library"
+        ]
+      },
+      {
+        "token_type": "method",
+        "token_modifiers": [
+          "library"
+        ],
+        "style": [
+          "polinka.semantic.rust.method.library"
+        ]
+      },
+      {
+        "token_type": "method",
+        "token_modifiers": [
+          "reference"
+        ],
+        "style": [
+          "polinka.semantic.rust.method.reference"
+        ]
+      },
+      {
+        "token_type": "method",
+        "token_modifiers": [
+          "unsafe"
+        ],
+        "style": [
+          "polinka.semantic.rust.overlay.method.unsafe"
+        ]
+      },
+      {
+        "token_type": "namespace",
+        "token_modifiers": [
+          "crateRoot"
+        ],
+        "style": [
+          "polinka.semantic.rust.namespace.crateRoot"
+        ]
+      },
+      {
+        "token_type": "namespace",
+        "token_modifiers": [
+          "library"
+        ],
+        "style": [
+          "polinka.semantic.rust.namespace.library"
+        ]
+      },
+      {
+        "token_type": "operator",
+        "token_modifiers": [
+          "controlFlow"
+        ],
+        "style": [
+          "polinka.semantic.rust.operator.controlFlow"
+        ]
+      },
+      {
+        "token_type": "operator",
+        "token_modifiers": [
+          "unsafe"
+        ],
+        "style": [
+          "polinka.semantic.rust.overlay.operator.unsafe"
+        ]
+      },
+      {
+        "token_type": "parameter",
+        "token_modifiers": [
+          "consuming"
+        ],
+        "style": [
+          "polinka.semantic.rust.parameter.consuming"
+        ]
+      },
+      {
+        "token_type": "parameter",
+        "token_modifiers": [
+          "reference"
+        ],
+        "style": [
+          "polinka.semantic.rust.parameter.reference"
+        ]
+      },
+      {
+        "token_type": "property",
+        "token_modifiers": [
+          "unsafe"
+        ],
+        "style": [
+          "polinka.semantic.rust.overlay.property.unsafe"
+        ]
+      },
+      {
+        "token_type": "punctuation",
+        "token_modifiers": [
+          "unsafe"
+        ],
+        "style": [
+          "polinka.semantic.rust.overlay.punctuation.unsafe"
+        ]
+      },
+      {
+        "token_type": "static",
+        "token_modifiers": [
+          "mutable"
+        ],
+        "style": [
+          "polinka.semantic.rust.static.mutable"
+        ]
+      },
+      {
+        "token_type": "static",
+        "token_modifiers": [
+          "unsafe"
+        ],
+        "style": [
+          "polinka.semantic.rust.overlay.static.unsafe"
+        ]
+      },
+      {
+        "token_type": "struct",
+        "token_modifiers": [
+          "library"
+        ],
+        "style": [
+          "polinka.semantic.rust.struct.library"
+        ]
+      },
+      {
+        "token_type": "struct",
+        "token_modifiers": [
+          "public"
+        ],
+        "style": [
+          "polinka.semantic.rust.struct.public"
+        ]
+      },
+      {
+        "token_type": "variable",
+        "token_modifiers": [
+          "unsafe"
+        ],
+        "style": [
+          "polinka.semantic.rust.overlay.variable.unsafe"
+        ]
+      },
+      {
+        "token_type": "variable",
+        "token_modifiers": [
+          "local"
+        ],
+        "style": [
+          "polinka.semantic.typescript.variable.local"
+        ]
+      },
+      {
+        "token_type": "attribute",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.attribute"
+        ]
+      },
+      {
+        "token_type": "attributeBracket",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.attributeBracket"
+        ]
+      },
+      {
+        "token_type": "builtinAttribute",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.builtinAttribute"
+        ]
+      },
+      {
+        "token_type": "builtinType",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.builtinType"
+        ]
+      },
+      {
+        "token_type": "const",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.const"
+        ]
+      },
+      {
+        "token_type": "constParameter",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.constParameter"
+        ]
+      },
+      {
+        "token_type": "derive",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.derive"
+        ]
+      },
+      {
+        "token_type": "deriveHelper",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.deriveHelper"
+        ]
+      },
+      {
+        "token_type": "formatSpecifier",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.formatSpecifier"
+        ]
+      },
+      {
+        "token_type": "label",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.label"
+        ]
+      },
+      {
+        "token_type": "lifetime",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.lifetime"
+        ]
+      },
+      {
+        "token_type": "macro",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.macro"
+        ]
+      },
+      {
+        "token_type": "selfKeyword",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.selfKeyword"
+        ]
+      },
+      {
+        "token_type": "selfTypeKeyword",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.selfTypeKeyword"
+        ]
+      },
+      {
+        "token_type": "static",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.static"
+        ]
+      },
+      {
+        "token_type": "typeAlias",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.typeAlias"
+        ]
+      },
+      {
+        "token_type": "union",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.rust.union"
+        ]
+      },
+      {
+        "token_type": "property",
+        "token_modifiers": [
+          "defaultLibrary",
+          "readonly"
+        ],
+        "style": [
+          "polinka.semantic.property.defaultLibrary.readonly"
+        ]
+      },
+      {
+        "token_type": "variable",
+        "token_modifiers": [
+          "defaultLibrary",
+          "readonly"
+        ],
+        "style": [
+          "polinka.semantic.variable.defaultLibrary.readonly"
+        ]
+      },
+      {
+        "token_type": "variable",
+        "token_modifiers": [
+          "constant",
+          "defaultLibrary"
+        ],
+        "style": [
+          "polinka.semantic.variable.constant.defaultLibrary"
+        ]
+      },
+      {
+        "token_type": "parameter",
+        "token_modifiers": [
+          "mutable"
+        ],
+        "style": [
+          "polinka.semantic.parameter.mutable"
+        ]
+      },
+      {
+        "token_type": "property",
+        "token_modifiers": [
+          "readonly"
+        ],
+        "style": [
+          "polinka.semantic.property.readonly"
+        ]
+      },
+      {
+        "token_type": "property",
+        "token_modifiers": [
+          "defaultLibrary"
+        ],
+        "style": [
+          "polinka.semantic.property.defaultLibrary"
+        ]
+      },
+      {
+        "token_type": "variable",
+        "token_modifiers": [
+          "static"
+        ],
+        "style": [
+          "polinka.semantic.variable.static"
+        ]
+      },
+      {
+        "token_type": "struct",
+        "token_modifiers": [
+          "definition"
+        ],
+        "style": [
+          "polinka.semantic.struct.definition"
+        ]
+      },
+      {
+        "token_type": "struct",
+        "token_modifiers": [
+          "declaration"
+        ],
+        "style": [
+          "polinka.semantic.struct.declaration"
+        ]
+      },
+      {
+        "token_type": "typeParameter",
+        "token_modifiers": [
+          "definition"
+        ],
+        "style": [
+          "polinka.semantic.typeParameter.definition"
+        ]
+      },
+      {
+        "token_type": "typeParameter",
+        "token_modifiers": [
+          "declaration"
+        ],
+        "style": [
+          "polinka.semantic.typeParameter.declaration"
+        ]
+      },
+      {
+        "token_type": "interface",
+        "token_modifiers": [
+          "definition"
+        ],
+        "style": [
+          "polinka.semantic.interface.definition"
+        ]
+      },
+      {
+        "token_type": "interface",
+        "token_modifiers": [
+          "declaration"
+        ],
+        "style": [
+          "polinka.semantic.interface.declaration"
+        ]
+      },
+      {
+        "token_type": "enum",
+        "token_modifiers": [
+          "definition"
+        ],
+        "style": [
+          "polinka.semantic.enum.definition"
+        ]
+      },
+      {
+        "token_type": "enum",
+        "token_modifiers": [
+          "declaration"
+        ],
+        "style": [
+          "polinka.semantic.enum.declaration"
+        ]
+      },
+      {
+        "token_type": "class",
+        "token_modifiers": [
+          "definition"
+        ],
+        "style": [
+          "polinka.semantic.class.definition"
+        ]
+      },
+      {
+        "token_type": "class",
+        "token_modifiers": [
+          "declaration"
+        ],
+        "style": [
+          "polinka.semantic.class.declaration"
+        ]
+      },
+      {
+        "token_type": "interface",
+        "token_modifiers": [
+          "defaultLibrary"
+        ],
+        "style": [
+          "polinka.semantic.interface.defaultLibrary"
+        ]
+      },
+      {
+        "token_type": "class",
+        "token_modifiers": [
+          "defaultLibrary"
+        ],
+        "style": [
+          "polinka.semantic.class.defaultLibrary"
+        ]
+      },
+      {
+        "token_type": "string",
+        "token_modifiers": [
+          "format"
+        ],
+        "style": [
+          "polinka.semantic.string.format"
+        ]
+      },
+      {
+        "token_type": "method",
+        "token_modifiers": [
+          "static"
+        ],
+        "style": [
+          "polinka.semantic.method.static"
+        ]
+      },
+      {
+        "token_type": "method",
+        "token_modifiers": [
+          "definition"
+        ],
+        "style": [
+          "polinka.semantic.method.definition"
+        ]
+      },
+      {
+        "token_type": "method",
+        "token_modifiers": [
+          "declaration"
+        ],
+        "style": [
+          "polinka.semantic.method.declaration"
+        ]
+      },
+      {
+        "token_type": "method",
+        "token_modifiers": [
+          "defaultLibrary"
+        ],
+        "style": [
+          "polinka.semantic.method.defaultLibrary"
+        ]
+      },
+      {
+        "token_type": "variable",
+        "token_modifiers": [
+          "readonly"
+        ],
+        "style": [
+          "polinka.semantic.variable.readonly"
+        ]
+      },
+      {
+        "token_type": "variable",
+        "token_modifiers": [
+          "constant"
+        ],
+        "style": [
+          "polinka.semantic.variable.constant"
+        ]
+      },
+      {
+        "token_type": "variable",
+        "token_modifiers": [
+          "mutable"
+        ],
+        "style": [
+          "polinka.semantic.variable.mutable"
+        ]
+      },
+      {
+        "token_type": "variable",
+        "token_modifiers": [
+          "local"
+        ],
+        "style": [
+          "polinka.semantic.variable.local"
+        ]
+      },
+      {
+        "token_type": "variable",
+        "token_modifiers": [
+          "defaultLibrary"
+        ],
+        "style": [
+          "polinka.semantic.variable.defaultLibrary"
+        ]
+      },
+      {
+        "token_type": "type",
+        "token_modifiers": [
+          "definition"
+        ],
+        "style": [
+          "polinka.semantic.type.definition"
+        ]
+      },
+      {
+        "token_type": "type",
+        "token_modifiers": [
+          "declaration"
+        ],
+        "style": [
+          "polinka.semantic.type.declaration"
+        ]
+      },
+      {
+        "token_type": "type",
+        "token_modifiers": [
+          "defaultLibrary"
+        ],
+        "style": [
+          "polinka.semantic.type.defaultLibrary"
+        ]
+      },
+      {
+        "token_type": "string",
+        "token_modifiers": [
+          "documentation"
+        ],
+        "style": [
+          "polinka.semantic.string.documentation"
+        ]
+      },
+      {
+        "token_type": "keyword",
+        "token_modifiers": [
+          "controlFlow"
+        ],
+        "style": [
+          "polinka.semantic.keyword.controlFlow"
+        ]
+      },
+      {
+        "token_type": "member",
+        "token_modifiers": [
+          "defaultLibrary"
+        ],
+        "style": [
+          "polinka.semantic.member.defaultLibrary"
+        ]
+      },
+      {
+        "token_type": "function",
+        "token_modifiers": [
+          "definition"
+        ],
+        "style": [
+          "polinka.semantic.function.definition"
+        ]
+      },
+      {
+        "token_type": "function",
+        "token_modifiers": [
+          "declaration"
+        ],
+        "style": [
+          "polinka.semantic.function.declaration"
+        ]
+      },
+      {
+        "token_type": "function",
+        "token_modifiers": [
+          "defaultLibrary"
+        ],
+        "style": [
+          "polinka.semantic.function.defaultLibrary"
+        ]
+      },
+      {
+        "token_type": "comment",
+        "token_modifiers": [
+          "documentation"
+        ],
+        "style": [
+          "polinka.semantic.comment.documentation"
+        ]
+      },
+      {
+        "token_type": "generic",
+        "token_modifiers": [
+          "attribute"
+        ],
+        "style": [
+          "polinka.semantic.generic.attribute"
+        ]
+      },
+      {
+        "token_type": "property",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.property"
+        ]
+      },
+      {
+        "token_type": "static",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.static"
+        ]
+      },
+      {
+        "token_type": "formatSpecifier",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.formatSpecifier"
+        ]
+      },
+      {
+        "token_type": "invalidEscapeSequence",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.invalidEscapeSequence"
+        ]
+      },
+      {
+        "token_type": "enumMember",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.enumMember"
+        ]
+      },
+      {
+        "token_type": "selfParameter",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.selfParameter"
+        ]
+      },
+      {
+        "token_type": "selfKeyword",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.selfKeyword"
+        ]
+      },
+      {
+        "token_type": "clsParameter",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.clsParameter"
+        ]
+      },
+      {
+        "token_type": "parameter",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.parameter"
+        ]
+      },
+      {
+        "token_type": "event",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.event"
+        ]
+      },
+      {
+        "token_type": "union",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.union"
+        ]
+      },
+      {
+        "token_type": "struct",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.struct"
+        ]
+      },
+      {
+        "token_type": "typeParameter",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.typeParameter"
+        ]
+      },
+      {
+        "token_type": "interface",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.interface"
+        ]
+      },
+      {
+        "token_type": "enum",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.enum"
+        ]
+      },
+      {
+        "token_type": "class",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.class"
+        ]
+      },
+      {
+        "token_type": "selfTypeKeyword",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.selfTypeKeyword"
+        ]
+      },
+      {
+        "token_type": "builtinType",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.builtinType"
+        ]
+      },
+      {
+        "token_type": "typeAlias",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.typeAlias"
+        ]
+      },
+      {
+        "token_type": "regexp",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.regexp"
+        ]
+      },
+      {
+        "token_type": "escapeSequence",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.escapeSequence"
+        ]
+      },
+      {
+        "token_type": "semicolon",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.semicolon"
+        ]
+      },
+      {
+        "token_type": "dot",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.dot"
+        ]
+      },
+      {
+        "token_type": "comma",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.comma"
+        ]
+      },
+      {
+        "token_type": "colon",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.colon"
+        ]
+      },
+      {
+        "token_type": "parenthesis",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.parenthesis"
+        ]
+      },
+      {
+        "token_type": "bracket",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.bracket"
+        ]
+      },
+      {
+        "token_type": "brace",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.brace"
+        ]
+      },
+      {
+        "token_type": "attributeBracket",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.attributeBracket"
+        ]
+      },
+      {
+        "token_type": "angle",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.angle"
+        ]
+      },
+      {
+        "token_type": "modifier",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.modifier"
+        ]
+      },
+      {
+        "token_type": "method",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.method"
+        ]
+      },
+      {
+        "token_type": "member",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.member"
+        ]
+      },
+      {
+        "token_type": "procMacro",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.procMacro"
+        ]
+      },
+      {
+        "token_type": "macro",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.macro"
+        ]
+      },
+      {
+        "token_type": "builtinConstant",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.builtinConstant"
+        ]
+      },
+      {
+        "token_type": "boolean",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.boolean"
+        ]
+      },
+      {
+        "token_type": "builtinAttribute",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.builtinAttribute"
+        ]
+      },
+      {
+        "token_type": "variable",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.variable"
+        ]
+      },
+      {
+        "token_type": "unresolvedReference",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.unresolvedReference"
+        ]
+      },
+      {
+        "token_type": "generic",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.generic"
+        ]
+      },
+      {
+        "token_type": "type",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.type"
+        ]
+      },
+      {
+        "token_type": "string",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.string"
+        ]
+      },
+      {
+        "token_type": "punctuation",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.punctuation"
+        ]
+      },
+      {
+        "token_type": "macroBang",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.macroBang"
+        ]
+      },
+      {
+        "token_type": "operator",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.operator"
+        ]
+      },
+      {
+        "token_type": "negation",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.negation"
+        ]
+      },
+      {
+        "token_type": "logical",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.logical"
+        ]
+      },
+      {
+        "token_type": "comparison",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.comparison"
+        ]
+      },
+      {
+        "token_type": "bitwise",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.bitwise"
+        ]
+      },
+      {
+        "token_type": "arithmetic",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.arithmetic"
+        ]
+      },
+      {
+        "token_type": "number",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.number"
+        ]
+      },
+      {
+        "token_type": "namespace",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.namespace"
+        ]
+      },
+      {
+        "token_type": "lifetime",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.lifetime"
+        ]
+      },
+      {
+        "token_type": "label",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.label"
+        ]
+      },
+      {
+        "token_type": "keyword",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.keyword"
+        ]
+      },
+      {
+        "token_type": "function",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.function"
+        ]
+      },
+      {
+        "token_type": "constParameter",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.constParameter"
+        ]
+      },
+      {
+        "token_type": "const",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.const"
+        ]
+      },
+      {
+        "token_type": "comment",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.comment"
+        ]
+      },
+      {
+        "token_type": "character",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.character"
+        ]
+      },
+      {
+        "token_type": "toolModule",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.toolModule"
+        ]
+      },
+      {
+        "token_type": "deriveHelper",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.deriveHelper"
+        ]
+      },
+      {
+        "token_type": "derive",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.derive"
+        ]
+      },
+      {
+        "token_type": "decorator",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.decorator"
+        ]
+      },
+      {
+        "token_type": "attribute",
+        "token_modifiers": [],
+        "style": [
+          "polinka.semantic.attribute"
+        ]
+      }
+    ]
+  }
+}

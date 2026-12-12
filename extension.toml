@@ -1,6 +1,7 @@
-id = "rsms"
-name = "rsms"
-version = "0.0.1"
+id = "rasmus-theme"
+name = "Rasmus Theme"
+version = "0.6.0"
 schema_version = 1
 authors = ["blaqat <blaqat.ag@gmail.com>"]
-description = "rsms theme family"
+description = "Rasmus theme for Zed"
+repository = "https://github.com/biaqat/rasmus-theme-zed"

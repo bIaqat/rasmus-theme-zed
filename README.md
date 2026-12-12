@@ -14,7 +14,7 @@ Rasmus theme for Zed inspired by [rsms sublime theme](https://github.com/rsms/su
 
 ## Installation
 1. Copy themes/rsms.json to ~/.config/zed/themes/
-2. Open Zed and navigate to Settings -> Theme -> rsms dark / rsms bright / rsms dark mono
+2. Open Zed and navigate to Settings -> Theme -> Rasmus Dark / Rasmus Bright / Rasmus Dark Mono
 
 ## Recommended settings
 Sublime only highlights the current line in the gutter. To match, merge recommended-settings.json into your Zed settings (`~/.config/zed/settings.json`). It sets `"current_line_highlight": "gutter"` and the semantic token rules the theme uses.
